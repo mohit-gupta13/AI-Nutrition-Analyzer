@@ -1,0 +1,23 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.streamlit/
+.DS_Store
+
+# Model files (optional - uncomment if you don't want to commit models)
+models/*.pt
+
+# Training results (optional - uncomment if you don't want to commit training data)
+# training_results/
+
+dataset_fruits_vegies/*
+
+fruits_vegetables_model_v1/weights/*
